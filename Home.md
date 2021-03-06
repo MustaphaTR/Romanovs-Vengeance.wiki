@@ -8,7 +8,7 @@ Romanov's Vengeance is a 3rd party [OpenRA](http://www.openra.net) mod based on 
 
 Our latest playests are available for download [here](https://github.com/MustaphaTR/Romanovs-Vengeance/releases).
 
-You can also [download this repository](https://github.com/MustaphaTR/Romanovs-Vengeance/archive/master.zip) and manually build the latest developement version. You can find instructions on how to run the developement version on [our Discord server](https://discord.gg/T2PtX7N).
+You can also [download this repository](https://github.com/MustaphaTR/Romanovs-Vengeance/archive/master.zip) and manually build the latest developement version. You can find instructions on how to run the developement version on [Building Developement Versions](https://github.com/MustaphaTR/Romanovs-Vengeance/wiki/Building-Developement-Versions) page.
 
 Please note that mod is still under developement, even the playtest versions are susceptible to bugs. There are still a few features from the original game that are still missing, there are seveal placeholder artwork and new stuff and balancing are always subject to change.
 
