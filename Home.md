@@ -14,7 +14,7 @@ Please note that mod is still under developement, even the playtest versions are
 
 ## Do I Need the Original Game?
 
-While you don't need the game itself, you are going to need some files from original Red Alert 2 and Yuri's Revenge. Since - unlike Tiberian Dawn, Red Alert 1 and Tiberian Sun - Red Alert 2 isn't Freeware, we can't provide these files for you. The ingame content manager can fetch these files from an original Red Alert 2 disc (installation from Original Yuri's Revenge disc is currently missing), an Origin installation or a The First Decade disc. If you have the necessary files from other means, you can manually put the needed files to your content folder. You can find instructions on that on [our Discord server](https://discord.gg/T2PtX7N).
+While you don't need the game itself, you are going to need some files from original Red Alert 2 and Yuri's Revenge. Since - unlike Tiberian Dawn, Red Alert 1 and Tiberian Sun - Red Alert 2 isn't Freeware, we can't provide these files for you. The ingame content manager can fetch these files from an original Red Alert 2 disc (installation from Original Yuri's Revenge disc is currently missing), an Origin installation or a The First Decade disc. If you have the necessary files from other means, you can manually put the needed files to your content folder. You can find instructions on that on [Manual Content Installation](https://github.com/MustaphaTR/Romanovs-Vengeance/wiki/Manual-Content-Installation) page.
 
 ## I Found A Bug.
 
