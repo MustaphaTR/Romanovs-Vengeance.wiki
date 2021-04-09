@@ -1,4 +1,4 @@
-Romanov's Vengeange requires files from original Command & Conquer: Red Alert 2 and its expansion Yuri's Revenge. As Red Alert 2, unlike previous CnC games, is not freeware we cannot provide you these files. If you own the original game discs (currently original Yuri's Revenge disc isn't supported), The First Decade disc or own the game on Origin, the ingame content installer can fetch the files from them. If you have the files in another way, you may need to do a manual content installation.
+Romanov's Vengeange requires files from original Command & Conquer: Red Alert 2 and its expansion Yuri's Revenge. As Red Alert 2, unlike previous CnC games, is not freeware we cannot provide you these files. If you own the original game discs (currently original Yuri's Revenge disc isn't supported), The First Decade disc or own the game on Origin, the ingame content installer can fetch the files from them. If you have the files in another way, you will need to do a manual content installation.
 
 The following files are required for Romanov's Vengeange to run:
 - `ra2.mix`
