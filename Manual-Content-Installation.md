@@ -7,7 +7,7 @@ The following files are required for Romanov's Vengeange to run:
 - `langmd.mix`
 
 These files are not required but are used by Romanov's Vengeange:
-- `THEME.mix`
+- `THEME.MIX`
 - `thememd.mix`
 - `taunts` folder
 
