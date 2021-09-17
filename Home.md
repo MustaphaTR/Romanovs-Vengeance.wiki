@@ -18,4 +18,4 @@ While you don't need the game itself, you are going to need some files from orig
 
 ## I Found A Bug.
 
-We would rather you report bugs and do your suggestions on [our Discord server](https://discord.gg/T2PtX7N) first. But if you don't have a Discord account, of course you can report them [here](https://github.com/MustaphaTR/Romanovs-Vengeance/issues/new).
+We would rather you report bugs and do your suggestions on [our Discord server](https://discord.gg/hk428Wk) first. But if you don't have a Discord account, of course you can report them [here](https://github.com/MustaphaTR/Romanovs-Vengeance/issues/new).
